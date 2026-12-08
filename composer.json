@@ -90,7 +90,7 @@
     "oscarotero/env": "^2.1",
     "roots/wordpress": "7.1.5",
     "roots/wp-config": "1.0.0",
-    "humanmade/s3-uploads": "3.0.13",
+    "humanmade/s3-uploads": "3.0.14",
     "wpackagist-plugin/elementor": "4.4.2",
     "wpackagist-plugin/timeline-widget-addon-for-elementor": "1.7.5",
     "wpackagist-theme/hello-elementor": "3.5.2",
