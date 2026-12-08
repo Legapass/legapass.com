@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4a91a31d388cfb394ccbec3c64ddfdb5",
+    "content-hash": "8e9f6edf0323e23a2f6692f76cfd9004",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3783,15 +3783,15 @@
         },
         {
             "name": "wpackagist-plugin/wp-mail-smtp",
-            "version": "4.9.0",
+            "version": "4.10.5",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-mail-smtp/",
-                "reference": "tags/4.9.0"
+                "reference": "tags/4.10.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.9.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.10.5.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"

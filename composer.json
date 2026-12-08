@@ -103,7 +103,7 @@
     "wpackagist-plugin/disable-xml-rpc": "1.0.1",
     "wpackagist-plugin/simple-cloudflare-turnstile": "1.44.8",
     "wpackagist-plugin/seo-by-rank-math": "1.0.283",
-    "wpackagist-plugin/wp-mail-smtp": "4.9.0",
+    "wpackagist-plugin/wp-mail-smtp": "4.10.5",
     "wpackagist-plugin/translatepress-multilingual": "3.4.2",
     "wpackagist-plugin/wp-sweep": "1.2.0",
     "wpackagist-plugin/varnish-http-purge": "5.13.0",
