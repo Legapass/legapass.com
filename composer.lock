@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "92458b7a4ef1468b178fdb62577754a4",
+    "content-hash": "b43312fba9076c20cb53725633ed2965",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3675,15 +3675,15 @@
         },
         {
             "name": "wpackagist-plugin/simple-cloudflare-turnstile",
-            "version": "1.42.1",
+            "version": "1.44.8",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/simple-cloudflare-turnstile/",
-                "reference": "tags/1.42.1"
+                "reference": "tags/1.44.8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/simple-cloudflare-turnstile.1.42.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/simple-cloudflare-turnstile.1.44.8.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
