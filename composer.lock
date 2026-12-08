@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b43312fba9076c20cb53725633ed2965",
+    "content-hash": "04d2d1898d139a26948bf003e5f79edd",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3729,15 +3729,15 @@
         },
         {
             "name": "wpackagist-plugin/translatepress-multilingual",
-            "version": "3.2.6",
+            "version": "3.4.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/translatepress-multilingual/",
-                "reference": "tags/3.2.6"
+                "reference": "tags/3.4.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/translatepress-multilingual.3.2.6.zip"
+                "url": "https://downloads.wordpress.org/plugin/translatepress-multilingual.3.4.2.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
