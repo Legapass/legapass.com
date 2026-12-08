@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6c7bbf48ab66c66e84f1a82baea2dfbe",
+    "content-hash": "f801f7a914e313ae78a8656261d17dd6",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3660,15 +3660,15 @@
         },
         {
             "name": "wpackagist-plugin/header-footer-elementor",
-            "version": "2.9.2",
+            "version": "2.9.8",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/header-footer-elementor/",
-                "reference": "tags/2.9.2"
+                "reference": "tags/2.9.8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/header-footer-elementor.2.9.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/header-footer-elementor.2.9.8.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
