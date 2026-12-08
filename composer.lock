@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f801f7a914e313ae78a8656261d17dd6",
+    "content-hash": "b9b1e25955d422ba10afc5ceb2c83190",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3750,15 +3750,15 @@
         },
         {
             "name": "wpackagist-plugin/timeline-widget-addon-for-elementor",
-            "version": "1.7.0",
+            "version": "1.7.5",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/timeline-widget-addon-for-elementor/",
-                "reference": "tags/1.7.0"
+                "reference": "tags/1.7.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/timeline-widget-addon-for-elementor.1.7.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/timeline-widget-addon-for-elementor.1.7.5.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
