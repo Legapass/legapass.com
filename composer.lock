@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "04d2d1898d139a26948bf003e5f79edd",
+    "content-hash": "6ff97bd22a55fe0bec954f0ac80eb043",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3747,15 +3747,15 @@
         },
         {
             "name": "wpackagist-plugin/varnish-http-purge",
-            "version": "5.12.1",
+            "version": "5.13.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/varnish-http-purge/",
-                "reference": "tags/5.12.1"
+                "reference": "tags/5.13.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/varnish-http-purge.5.12.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/varnish-http-purge.5.13.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
