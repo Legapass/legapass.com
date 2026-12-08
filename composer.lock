@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "402be46c442859e9ab05601c315f19f8",
+    "content-hash": "92458b7a4ef1468b178fdb62577754a4",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3657,15 +3657,15 @@
         },
         {
             "name": "wpackagist-plugin/seo-by-rank-math",
-            "version": "1.0.275",
+            "version": "1.0.283",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/seo-by-rank-math/",
-                "reference": "tags/1.0.275"
+                "reference": "tags/1.0.283"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/seo-by-rank-math.1.0.275.zip"
+                "url": "https://downloads.wordpress.org/plugin/seo-by-rank-math.1.0.283.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
