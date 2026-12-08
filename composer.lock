@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b9b1e25955d422ba10afc5ceb2c83190",
+    "content-hash": "deee2115416eb18ef97839d86488af0a",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3732,15 +3732,15 @@
         },
         {
             "name": "wpackagist-plugin/split-test-for-elementor",
-            "version": "1.9.2",
+            "version": "1.9.3",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/split-test-for-elementor/",
-                "reference": "tags/1.9.2"
+                "reference": "tags/1.9.3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/split-test-for-elementor.1.9.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/split-test-for-elementor.1.9.3.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
