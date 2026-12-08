@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6a974dc2519eae73923cdc43529cfad9",
+    "content-hash": "d00cbac6e1b7688e46cd26552bb5da8e",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3819,15 +3819,15 @@
         },
         {
             "name": "wpackagist-plugin/wp-sweep",
-            "version": "1.2.0",
+            "version": "2.0.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-sweep/",
-                "reference": "tags/1.2.0"
+                "reference": "tags/2.0.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-sweep.1.2.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-sweep.2.0.1.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
