@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6ff97bd22a55fe0bec954f0ac80eb043",
+    "content-hash": "4a91a31d388cfb394ccbec3c64ddfdb5",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3765,15 +3765,15 @@
         },
         {
             "name": "wpackagist-plugin/wp-2fa",
-            "version": "4.1.0",
+            "version": "4.3.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-2fa/",
-                "reference": "tags/4.1.0"
+                "reference": "tags/4.3.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-2fa.4.1.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-2fa.4.3.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
