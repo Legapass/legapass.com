@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a9f00182094a90ea5463c1e3273a6250",
+    "content-hash": "8d0dacc0c15bc3f03e19b67303f6c753",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3567,15 +3567,15 @@
         },
         {
             "name": "wpackagist-plugin/coming-soon",
-            "version": "6.20.7",
+            "version": "6.20.13",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/coming-soon/",
-                "reference": "tags/6.20.7"
+                "reference": "tags/6.20.13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/coming-soon.6.20.7.zip"
+                "url": "https://downloads.wordpress.org/plugin/coming-soon.6.20.13.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
